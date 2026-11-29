@@ -1,5 +1,5 @@
 {
-  "currentIndex": 6,
+  "currentIndex": 0,
   "lastRunAt": "2026-09-03T12:06:15.456Z",
   "publishedItems": [
     {
@@ -8178,10 +8178,42 @@
         "youtube"
       ],
       "reciterName": "Mishary Rashid Alafasy"
+    },
+    {
+      "id": "autopilot-1795953887114",
+      "timestamp": "2026-09-03T12:06:15.456Z",
+      "theme": "Noble Coran — Versets & Récitation Audio",
+      "type": "quran_verse",
+      "format": "carousel",
+      "carouselPackId": "carousel-fasting-iftar",
+      "bookOrSurah": "الصيام والإفطار 🌙 • Invocations & Vertus du Jeûne et de la Rupture",
+      "numberOrAyah": "Sourate Al-Haqqah — Verset 24",
+      "surahNumber": 40,
+      "ayahNumber": 60,
+      "arabicText": "« ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ »",
+      "translationFr": "« La soif est étanchée, les veines sont humectées, et la récompense est assurée si Allah le veut »",
+      "translationEn": "“And your Lord says, 'Call upon Me; I will respond to you.'”",
+      "contentHash": "وقال ربكم ادعوني أستجب لكم",
+      "audioUrl": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4220.mp3",
+      "videoUrl": "https://res.cloudinary.com/zmgzjmpl/video/upload/v1795953835/ieptrtk4xjahbigt8hc0.mp4",
+      "carouselSlides": [
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1795953828/l5zgsyl3r1pjdcyq7pmx.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1795953829/pofcovmhuqis5g9whltq.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1795953829/bdnxs96tisgzzekwm9c8.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1795953831/wlmcexylzekzazkdyuch.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1795953831/glr8xrux6ulyhajthzwe.png"
+      ],
+      "cardImageUrl": "https://res.cloudinary.com/zmgzjmpl/image/upload/v1795953828/l5zgsyl3r1pjdcyq7pmx.png",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "reciterName": "Mishary Rashid Alafasy"
     }
   ],
   "lastCarouselRunAt": "2026-09-03T12:06:15.456Z",
-  "lastCarouselPackId": "carousel-rain-thunder",
+  "lastCarouselPackId": "carousel-fasting-iftar",
   "publishedCarouselPackIds": [
     "carousel-sabah",
     "carousel-masaa",
@@ -8389,6 +8421,7 @@
     "carousel-illness-visiting",
     "carousel-anger-calmness",
     "carousel-entering-market",
-    "carousel-rain-thunder"
+    "carousel-rain-thunder",
+    "carousel-fasting-iftar"
   ]
 }
