@@ -1,5 +1,5 @@
 {
-  "currentIndex": 0,
+  "currentIndex": 1,
   "lastRunAt": "2026-09-03T12:06:15.456Z",
   "publishedItems": [
     {
@@ -8210,10 +8210,42 @@
         "youtube"
       ],
       "reciterName": "Mishary Rashid Alafasy"
+    },
+    {
+      "id": "autopilot-1795975459715",
+      "timestamp": "2026-09-03T12:06:15.456Z",
+      "theme": "Motivation & Sagesse Islamique (Tawakkul)",
+      "type": "islamic_reminder",
+      "format": "carousel",
+      "carouselPackId": "carousel-names-of-allah",
+      "bookOrSurah": "أسماء الله الحسنى ✨ • Invoquer Allah par Ses Plus Beaux Noms & le Nom Suprême",
+      "numberOrAyah": "Sourate Al-A'raf — Verset 180",
+      "surahNumber": 13,
+      "ayahNumber": 28,
+      "arabicText": "« دَعَا اللَّهَ بِاسْمِهِ الْأَعْظَمِ الَّذِي إِذَا دُعِيَ بِهِ أَجَابَ وَإِذَا سُئِلَ بِهِ أَعْطَى »",
+      "translationFr": "« Il a invoqué Allah par Son Nom Suprême qui, dès qu'Il est imploré par lui, exauce sans faillir »",
+      "translationEn": "“Unquestionably, by the remembrance of Allah hearts are assured.”",
+      "contentHash": "الذين آمنوا وتطمئن قلوبهم بذكر",
+      "audioUrl": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/1735.mp3",
+      "videoUrl": "https://res.cloudinary.com/zmgzjmpl/video/upload/v1795975425/r0iigoe822zvhf6odhuk.mp4",
+      "carouselSlides": [
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1795975411/dmfdb9feviog9sgetvsr.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1795975412/shwwqsi0tm8b2jkqmqpx.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1795975413/msy62wpk2bu31kfwyawv.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1795975415/onvghkf3l2hov2slicwb.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1795975416/idyzx0imwos6oa9ifqrf.png"
+      ],
+      "cardImageUrl": "https://res.cloudinary.com/zmgzjmpl/image/upload/v1795975411/dmfdb9feviog9sgetvsr.png",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "reciterName": "Mishary Rashid Alafasy"
     }
   ],
   "lastCarouselRunAt": "2026-09-03T12:06:15.456Z",
-  "lastCarouselPackId": "carousel-fasting-iftar",
+  "lastCarouselPackId": "carousel-names-of-allah",
   "publishedCarouselPackIds": [
     "carousel-sabah",
     "carousel-masaa",
@@ -8422,6 +8454,7 @@
     "carousel-anger-calmness",
     "carousel-entering-market",
     "carousel-rain-thunder",
-    "carousel-fasting-iftar"
+    "carousel-fasting-iftar",
+    "carousel-names-of-allah"
   ]
 }
