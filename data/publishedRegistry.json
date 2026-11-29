@@ -1,5 +1,5 @@
 {
-  "currentIndex": 5,
+  "currentIndex": 6,
   "lastRunAt": "2026-09-03T12:06:15.456Z",
   "publishedItems": [
     {
@@ -8146,10 +8146,42 @@
         "youtube"
       ],
       "reciterName": "Mishary Rashid Alafasy"
+    },
+    {
+      "id": "autopilot-1795932284251",
+      "timestamp": "2026-09-03T12:06:15.456Z",
+      "theme": "Invocations & Adhkar (Protection & Barakah)",
+      "type": "authentic_dua",
+      "format": "carousel",
+      "carouselPackId": "carousel-rain-thunder",
+      "bookOrSurah": "الغيث والرياح 🌧️ • Invocations de la Pluie, du Tonnerre et du Vent",
+      "numberOrAyah": "Sourate Ash-Shura — Verset 28",
+      "surahNumber": 17,
+      "ayahNumber": 24,
+      "arabicText": "« ثِنْتَانِ مَا تُرَدَّانِ : الدُّعَاءُ عِنْدَ النِّدَاءِ ، وَتَحْتَ الْمَطَرِ »",
+      "translationFr": "« Deux invocations ne sont jamais rejetées : l'appel à la prière et sous la pluie tombante »",
+      "translationEn": "“My Lord, have mercy upon them [my parents] as they brought me up [when I was] small.”",
+      "contentHash": "رب ارحمهما كما ربياني صغيرا",
+      "audioUrl": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/2053.mp3",
+      "videoUrl": "https://res.cloudinary.com/zmgzjmpl/video/upload/v1795932250/zrmsrizprcea63kgc1lk.mp4",
+      "carouselSlides": [
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1795932243/hgc4lo34qtqrrzydgwhh.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1795932244/lj4mwicfv5hbxsrs9gau.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1795932244/qwykyvflinmdu0zuvmho.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1795932245/phzgbmpjwglxdwnz6hso.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1795932246/gmtxtjfsu1s2zzzfgfld.png"
+      ],
+      "cardImageUrl": "https://res.cloudinary.com/zmgzjmpl/image/upload/v1795932243/hgc4lo34qtqrrzydgwhh.png",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "reciterName": "Mishary Rashid Alafasy"
     }
   ],
   "lastCarouselRunAt": "2026-09-03T12:06:15.456Z",
-  "lastCarouselPackId": "carousel-entering-market",
+  "lastCarouselPackId": "carousel-rain-thunder",
   "publishedCarouselPackIds": [
     "carousel-sabah",
     "carousel-masaa",
@@ -8356,6 +8388,7 @@
     "carousel-travel-safar",
     "carousel-illness-visiting",
     "carousel-anger-calmness",
-    "carousel-entering-market"
+    "carousel-entering-market",
+    "carousel-rain-thunder"
   ]
 }
