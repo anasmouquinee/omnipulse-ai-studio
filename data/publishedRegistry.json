@@ -1,5 +1,5 @@
 {
-  "currentIndex": 3,
+  "currentIndex": 4,
   "lastRunAt": "2026-09-03T12:06:15.456Z",
   "publishedItems": [
     {
@@ -8306,10 +8306,42 @@
         "youtube"
       ],
       "reciterName": "Mishary Rashid Alafasy"
+    },
+    {
+      "id": "autopilot-1796061894612",
+      "timestamp": "2026-09-03T12:06:15.456Z",
+      "theme": "Motivation & Sagesse Islamique (Tawakkul)",
+      "type": "islamic_reminder",
+      "format": "carousel",
+      "carouselPackId": "carousel-masaa",
+      "bookOrSurah": "أذكار المساء 🌙 • Routine Adhkar du Soir & Paix Intérieure",
+      "numberOrAyah": "Sourate Ta-Ha — Verset 130",
+      "surahNumber": 52,
+      "ayahNumber": 48,
+      "arabicText": "« أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ رَبِّ الْعَالَمِينَ »",
+      "translationFr": "« Nous voici au soir et la royauté appartient à Allah, Seigneur des mondes »",
+      "translationEn": "“And be patient, [O Muhammad], for the decision of your Lord, for indeed, you are in Our eyes.”",
+      "contentHash": "واصبر لحكم ربك فإنك بأعيننا",
+      "audioUrl": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4783.mp3",
+      "videoUrl": "https://res.cloudinary.com/zmgzjmpl/video/upload/v1796061857/xy2hjmida4lf6wggg6ym.mp4",
+      "carouselSlides": [
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1796061847/vsbv9sk52lnpouojvgqv.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1796061848/vqvdvdfdmrprbfjhhqyk.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1796061849/pypxpbviy1fxadhaglyb.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1796061849/h58sskszfptavc2opncz.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1796061850/l6ubk4ajfigjzq0qmccu.png"
+      ],
+      "cardImageUrl": "https://res.cloudinary.com/zmgzjmpl/image/upload/v1796061847/vsbv9sk52lnpouojvgqv.png",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "reciterName": "Mishary Rashid Alafasy"
     }
   ],
   "lastCarouselRunAt": "2026-09-03T12:06:15.456Z",
-  "lastCarouselPackId": "carousel-sabah",
+  "lastCarouselPackId": "carousel-masaa",
   "publishedCarouselPackIds": [
     "carousel-sabah",
     "carousel-masaa",
@@ -8521,6 +8553,7 @@
     "carousel-fasting-iftar",
     "carousel-names-of-allah",
     "carousel-jannah-firdaus",
-    "carousel-sabah"
+    "carousel-sabah",
+    "carousel-masaa"
   ]
 }
