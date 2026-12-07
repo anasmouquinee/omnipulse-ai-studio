@@ -1,5 +1,5 @@
 {
-  "currentIndex": 6,
+  "currentIndex": 0,
   "lastRunAt": "2026-09-03T12:06:15.456Z",
   "publishedItems": [
     {
@@ -9074,10 +9074,42 @@
         "youtube"
       ],
       "reciterName": "Mishary Rashid Alafasy"
+    },
+    {
+      "id": "autopilot-1796666675177",
+      "timestamp": "2026-09-03T12:06:15.456Z",
+      "theme": "Motivation & Sagesse Islamique (Tawakkul)",
+      "type": "islamic_reminder",
+      "format": "carousel",
+      "carouselPackId": "carousel-entering-market",
+      "bookOrSurah": "دعاء دخول السوق 🛍️ • L'Invocation au Million de Bonnes Actions dans les Marchés",
+      "numberOrAyah": "Sourate An-Nur — Verset 37",
+      "surahNumber": 52,
+      "ayahNumber": 48,
+      "arabicText": "« كَتَبَ اللَّهُ لَهُ أَلْفَ أَلْفِ حَسَنَةٍ وَمَحَا عَنْهُ أَلْفَ أَلْفِ سَيِّئَةٍ »",
+      "translationFr": "« Allah lui inscrit un million de bonnes actions et lui efface un million de péchés »",
+      "translationEn": "“And be patient, [O Muhammad], for the decision of your Lord, for indeed, you are in Our eyes.”",
+      "contentHash": "واصبر لحكم ربك فإنك بأعيننا",
+      "audioUrl": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4783.mp3",
+      "videoUrl": "https://res.cloudinary.com/zmgzjmpl/video/upload/v1796666637/i27nurswcx4hc8nn5dxh.mp4",
+      "carouselSlides": [
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1796666626/vhyvje8zvh0sv9ktlw5n.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1796666627/baefek7p7ha8pvbbvc2x.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1796666628/usezfnvy4exfgwvoezku.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1796666628/zwa34lm9isrqmkbpiqg6.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1796666629/k3proycsr772xnakrbbe.png"
+      ],
+      "cardImageUrl": "https://res.cloudinary.com/zmgzjmpl/image/upload/v1796666626/vhyvje8zvh0sv9ktlw5n.png",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "reciterName": "Mishary Rashid Alafasy"
     }
   ],
   "lastCarouselRunAt": "2026-09-03T12:06:15.456Z",
-  "lastCarouselPackId": "carousel-anger-calmness",
+  "lastCarouselPackId": "carousel-entering-market",
   "publishedCarouselPackIds": [
     "carousel-sabah",
     "carousel-masaa",
@@ -9313,6 +9345,7 @@
     "carousel-heart-purification",
     "carousel-travel-safar",
     "carousel-illness-visiting",
-    "carousel-anger-calmness"
+    "carousel-anger-calmness",
+    "carousel-entering-market"
   ]
 }
