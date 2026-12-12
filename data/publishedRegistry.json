@@ -1,5 +1,5 @@
 {
-  "currentIndex": 0,
+  "currentIndex": 1,
   "lastRunAt": "2026-09-03T12:06:15.456Z",
   "publishedItems": [
     {
@@ -9554,10 +9554,42 @@
         "youtube"
       ],
       "reciterName": "Mishary Rashid Alafasy"
+    },
+    {
+      "id": "autopilot-1797077114242",
+      "timestamp": "2026-09-03T12:06:15.456Z",
+      "theme": "Noble Coran — Versets & Récitation Audio",
+      "type": "quran_verse",
+      "format": "carousel",
+      "carouselPackId": "carousel-post-prayer",
+      "bookOrSurah": "أذكار الصلاة 🕌 • Évocations Prescrites Après la Prière",
+      "numberOrAyah": "Sourate An-Nisa — Verset 103",
+      "surahNumber": 39,
+      "ayahNumber": 10,
+      "arabicText": "« مَنْ سَبَّحَ اللَّهَ دُبُرَ كُلِّ صَلَاةٍ ثَلَاثًا وَثَلَاثِينَ »",
+      "translationFr": "« Quiconque glorifie Allah après chaque prière 33 fois... »",
+      "translationEn": "“Indeed, the patient will be given their reward without account.”",
+      "contentHash": "إنما يوفى الصابرون أجرهم بغير ",
+      "audioUrl": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4068.mp3",
+      "videoUrl": "https://res.cloudinary.com/zmgzjmpl/video/upload/v1797077079/zjixdtwub3bfm1qcb6op.mp4",
+      "carouselSlides": [
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1797077066/sz0vfpg2lfaaomxwz3tk.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1797077066/tz5h016d9tihdxulpoh9.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1797077067/j4njewjbnk5kcb1fqzkl.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1797077068/rpvf7uajyyvyrmckmmoh.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1797077069/om5pc6jmsdlfwhao9dwk.png"
+      ],
+      "cardImageUrl": "https://res.cloudinary.com/zmgzjmpl/image/upload/v1797077066/sz0vfpg2lfaaomxwz3tk.png",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "reciterName": "Mishary Rashid Alafasy"
     }
   ],
   "lastCarouselRunAt": "2026-09-03T12:06:15.456Z",
-  "lastCarouselPackId": "carousel-baqiyat-salihat",
+  "lastCarouselPackId": "carousel-post-prayer",
   "publishedCarouselPackIds": [
     "carousel-sabah",
     "carousel-masaa",
@@ -9808,6 +9840,7 @@
     "carousel-jumuah-sunan",
     "carousel-qiyam-tahajjud",
     "carousel-shifa-ruqyah",
-    "carousel-baqiyat-salihat"
+    "carousel-baqiyat-salihat",
+    "carousel-post-prayer"
   ]
 }
