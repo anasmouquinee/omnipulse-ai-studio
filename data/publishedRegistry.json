@@ -1,5 +1,5 @@
 {
-  "currentIndex": 3,
+  "currentIndex": 4,
   "lastRunAt": "2026-09-03T12:06:15.456Z",
   "publishedItems": [
     {
@@ -9650,10 +9650,42 @@
         "youtube"
       ],
       "reciterName": "Mishary Rashid Alafasy"
+    },
+    {
+      "id": "autopilot-1797141906472",
+      "timestamp": "2026-09-03T12:06:15.456Z",
+      "theme": "Invocations & Adhkar (Protection & Barakah)",
+      "type": "authentic_dua",
+      "format": "carousel",
+      "carouselPackId": "carousel-parents-dua",
+      "bookOrSurah": "بر الوالدين 🤍 • Invocations Sacrées pour les Pères et Mères",
+      "numberOrAyah": "Sourate Al-Isra — Verset 23",
+      "surahNumber": 17,
+      "ayahNumber": 24,
+      "arabicText": "« وَاخْفِضْ لَهُمَا جَنَاحَ الذُّلِّ مِنَ الرَّحْمَةِ وَقُل رَّبِّ ارْحَمْهُمَا »",
+      "translationFr": "« Et incline vers eux l’aile de l’humilité par miséricorde, et dis : Ô mon Seigneur, fais-leur miséricorde »",
+      "translationEn": "“My Lord, have mercy upon them [my parents] as they brought me up [when I was] small.”",
+      "contentHash": "رب ارحمهما كما ربياني صغيرا",
+      "audioUrl": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/2053.mp3",
+      "videoUrl": "https://res.cloudinary.com/zmgzjmpl/video/upload/v1797141872/jtnqhvh8xxtgdv1k0dek.mp4",
+      "carouselSlides": [
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1797141865/wh3dq2xwsahdbmcyi48h.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1797141866/bubxbwrkaooynje3peeh.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1797141867/iwj8sayjslmhwmhacjip.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1797141867/tpavfseucuzfs8hnxzyq.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1797141868/ks05b2zcvoobd7yzm47u.png"
+      ],
+      "cardImageUrl": "https://res.cloudinary.com/zmgzjmpl/image/upload/v1797141865/wh3dq2xwsahdbmcyi48h.png",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "reciterName": "Mishary Rashid Alafasy"
     }
   ],
   "lastCarouselRunAt": "2026-09-03T12:06:15.456Z",
-  "lastCarouselPackId": "carousel-salawat-prophet",
+  "lastCarouselPackId": "carousel-parents-dua",
   "publishedCarouselPackIds": [
     "carousel-sabah",
     "carousel-masaa",
@@ -9907,6 +9939,7 @@
     "carousel-baqiyat-salihat",
     "carousel-post-prayer",
     "carousel-istikhara-tawakkul",
-    "carousel-salawat-prophet"
+    "carousel-salawat-prophet",
+    "carousel-parents-dua"
   ]
 }
