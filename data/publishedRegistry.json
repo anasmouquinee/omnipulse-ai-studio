@@ -1,5 +1,5 @@
 {
-  "currentIndex": 3,
+  "currentIndex": 4,
   "lastRunAt": "2026-09-03T12:06:15.456Z",
   "publishedItems": [
     {
@@ -10098,10 +10098,42 @@
         "youtube"
       ],
       "reciterName": "Mishary Rashid Alafasy"
+    },
+    {
+      "id": "autopilot-1797487471302",
+      "timestamp": "2026-09-03T12:06:15.456Z",
+      "theme": "Invocations & Adhkar (Protection & Barakah)",
+      "type": "authentic_dua",
+      "format": "carousel",
+      "carouselPackId": "carousel-fasting-iftar",
+      "bookOrSurah": "الصيام والإفطار 🌙 • Invocations & Vertus du Jeûne et de la Rupture",
+      "numberOrAyah": "Sourate Al-Haqqah — Verset 24",
+      "surahNumber": 9,
+      "ayahNumber": 129,
+      "arabicText": "« ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ »",
+      "translationFr": "« La soif est étanchée, les veines sont humectées, et la récompense est assurée si Allah le veut »",
+      "translationEn": "“Sufficient for me is Allah; there is no deity except Him. On Him I have relied, and He is the Lord of the Great Throne.”",
+      "contentHash": "حسبي الله لا إله إلا هو ۖ عليه",
+      "audioUrl": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/1364.mp3",
+      "videoUrl": "https://res.cloudinary.com/zmgzjmpl/video/upload/v1797487438/qwmca2vcverlc94vtogq.mp4",
+      "carouselSlides": [
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1797487424/zu8fkkncxecaq8kl5vmq.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1797487425/u61tj7kwnixyrceifebo.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1797487426/qv0e5gne5fjfuvs6mpdh.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1797487427/rvklfx6bpc3omhvybrdo.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1797487428/rclwahbs6uyllo8shvcq.png"
+      ],
+      "cardImageUrl": "https://res.cloudinary.com/zmgzjmpl/image/upload/v1797487424/zu8fkkncxecaq8kl5vmq.png",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "reciterName": "Mishary Rashid Alafasy"
     }
   ],
   "lastCarouselRunAt": "2026-09-03T12:06:15.456Z",
-  "lastCarouselPackId": "carousel-rain-thunder",
+  "lastCarouselPackId": "carousel-fasting-iftar",
   "publishedCarouselPackIds": [
     "carousel-sabah",
     "carousel-masaa",
@@ -10369,6 +10401,7 @@
     "carousel-illness-visiting",
     "carousel-anger-calmness",
     "carousel-entering-market",
-    "carousel-rain-thunder"
+    "carousel-rain-thunder",
+    "carousel-fasting-iftar"
   ]
 }
