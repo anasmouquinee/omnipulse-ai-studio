@@ -1,5 +1,5 @@
 {
-  "currentIndex": 4,
+  "currentIndex": 5,
   "lastRunAt": "2026-09-03T12:06:15.456Z",
   "publishedItems": [
     {
@@ -10130,10 +10130,42 @@
         "youtube"
       ],
       "reciterName": "Mishary Rashid Alafasy"
+    },
+    {
+      "id": "autopilot-1797509058161",
+      "timestamp": "2026-09-03T12:06:15.456Z",
+      "theme": "Hadith Sahih Authentique & Sagesse",
+      "type": "sahih_hadith",
+      "format": "carousel",
+      "carouselPackId": "carousel-names-of-allah",
+      "bookOrSurah": "أسماء الله الحسنى ✨ • Invoquer Allah par Ses Plus Beaux Noms & le Nom Suprême",
+      "numberOrAyah": "Sourate Al-A'raf — Verset 180",
+      "surahNumber": 3,
+      "ayahNumber": 139,
+      "arabicText": "« دَعَا اللَّهَ بِاسْمِهِ الْأَعْظَمِ الَّذِي إِذَا دُعِيَ بِهِ أَجَابَ وَإِذَا سُئِلَ بِهِ أَعْطَى »",
+      "translationFr": "« Il a invoqué Allah par Son Nom Suprême qui, dès qu'Il est imploré par lui, exauce sans faillir »",
+      "translationEn": "The Messenger of Allah ﷺ said: 'The strong believer is better and more beloved to Allah than the weak believer, while there is good in both. Strive for that which benefits you, seek help from Allah, and do not lose heart.'",
+      "contentHash": "المؤمن القوي خير وأحب إلى الله",
+      "audioUrl": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/432.mp3",
+      "videoUrl": "https://res.cloudinary.com/zmgzjmpl/video/upload/v1797509024/kfvbcxstnyci5dt2frxb.mp4",
+      "carouselSlides": [
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1797509013/risbetlhuhhqntbxwffq.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1797509014/nd8radsowwcifwsi3tnp.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1797509015/csbyinsetqgcrysiqo9h.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1797509016/emgpzdv2xfs5p9triwrd.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1797509017/to6ijwwdxh5fsrktlkpv.png"
+      ],
+      "cardImageUrl": "https://res.cloudinary.com/zmgzjmpl/image/upload/v1797509013/risbetlhuhhqntbxwffq.png",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "reciterName": "Mishary Rashid Alafasy"
     }
   ],
   "lastCarouselRunAt": "2026-09-03T12:06:15.456Z",
-  "lastCarouselPackId": "carousel-fasting-iftar",
+  "lastCarouselPackId": "carousel-names-of-allah",
   "publishedCarouselPackIds": [
     "carousel-sabah",
     "carousel-masaa",
@@ -10402,6 +10434,7 @@
     "carousel-anger-calmness",
     "carousel-entering-market",
     "carousel-rain-thunder",
-    "carousel-fasting-iftar"
+    "carousel-fasting-iftar",
+    "carousel-names-of-allah"
   ]
 }
