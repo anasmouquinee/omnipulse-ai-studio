@@ -1,5 +1,5 @@
 {
-  "currentIndex": 3,
+  "currentIndex": 4,
   "lastRunAt": "2026-09-03T12:06:15.456Z",
   "publishedItems": [
     {
@@ -10770,10 +10770,42 @@
         "youtube"
       ],
       "reciterName": "Mishary Rashid Alafasy"
+    },
+    {
+      "id": "autopilot-1798092272717",
+      "timestamp": "2026-09-03T12:06:15.456Z",
+      "theme": "Invocations & Adhkar (Protection & Barakah)",
+      "type": "authentic_dua",
+      "format": "carousel",
+      "carouselPackId": "carousel-wealth-debt",
+      "bookOrSurah": "قضاء الدين والرزق 💰 • Invocations pour Éteindre les Dettes & Élargir la Subsistance",
+      "numberOrAyah": "Sourate Nuh — Versets 10-11",
+      "surahNumber": 17,
+      "ayahNumber": 24,
+      "arabicText": "« لَوْ كَانَ عَلَيْكَ مِثْلُ جَبَلِ صِيرٍ دَيْنًا أَدَّاهُ اللَّهُ عَنْكَ »",
+      "translationFr": "« Même si tu avais une dette égale à la montagne de Sir, Allah la réglerait pour toi »",
+      "translationEn": "“My Lord, have mercy upon them [my parents] as they brought me up [when I was] small.”",
+      "contentHash": "رب ارحمهما كما ربياني صغيرا",
+      "audioUrl": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/2053.mp3",
+      "videoUrl": "https://res.cloudinary.com/zmgzjmpl/video/upload/v1798092238/wnnqdgxmvqday6edmdbu.mp4",
+      "carouselSlides": [
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1798092231/mzz70nol5quehk01wqo3.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1798092232/ajpx7yqphgxuzvhltclk.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1798092232/oiaqntrzhuessffzm81d.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1798092233/noqrvnggmepsamq60tzs.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1798092234/hhf7g8h6nyqybok0za9g.png"
+      ],
+      "cardImageUrl": "https://res.cloudinary.com/zmgzjmpl/image/upload/v1798092231/mzz70nol5quehk01wqo3.png",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "reciterName": "Mishary Rashid Alafasy"
     }
   ],
   "lastCarouselRunAt": "2026-09-03T12:06:15.456Z",
-  "lastCarouselPackId": "carousel-protection-evil-eye",
+  "lastCarouselPackId": "carousel-wealth-debt",
   "publishedCarouselPackIds": [
     "carousel-sabah",
     "carousel-masaa",
@@ -11062,6 +11094,7 @@
     "carousel-leaving-home",
     "carousel-sleep-waking",
     "carousel-adhan-wudu",
-    "carousel-protection-evil-eye"
+    "carousel-protection-evil-eye",
+    "carousel-wealth-debt"
   ]
 }
