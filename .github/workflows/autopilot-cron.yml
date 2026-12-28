@@ -25,11 +25,20 @@ jobs:
       - name: ⚙️ Setup Node.js Environment
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: '22'
           cache: 'npm'
 
-      - name: 📦 Install Project Dependencies
-        run: npm ci || npm install
+      - name: 🐍 Setup Python for Edge-TTS & Whisper
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: 📦 Install Project & Video Engine Dependencies
+        run: |
+          npm ci || npm install
+          npm --prefix scripts/hyperframes ci || npm --prefix scripts/hyperframes install
+          pip install -U openai-whisper edge-tts
 
       - name: 🛠️ Install FFmpeg, Librsvg & Arabic Calligraphy Fonts
         run: |

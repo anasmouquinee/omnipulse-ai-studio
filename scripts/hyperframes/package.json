@@ -1,0 +1,10 @@
+{
+  "name": "omnipulse-hyperframes-engine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Isolated ESM workspace for HyperFrames HTML-to-video rendering",
+  "dependencies": {
+    "hyperframes": "latest"
+  }
+}
