@@ -1,5 +1,5 @@
 {
-  "currentIndex": 6,
+  "currentIndex": 0,
   "lastRunAt": "2026-09-03T12:06:15.456Z",
   "publishedItems": [
     {
@@ -11314,10 +11314,42 @@
         "youtube"
       ],
       "reciterName": "Mishary Rashid Alafasy"
+    },
+    {
+      "id": "autopilot-1798567544638",
+      "timestamp": "2026-09-03T12:06:15.456Z",
+      "theme": "Motivation & Sagesse Islamique (Tawakkul)",
+      "type": "islamic_reminder",
+      "format": "carousel",
+      "carouselPackId": "carousel-rizq-barakah",
+      "bookOrSurah": "بركة الرزق 🌿 • Invocations pour la Subsistance & l'Abondance Halal",
+      "numberOrAyah": "Sourate At-Talaq — Versets 2-3",
+      "surahNumber": 52,
+      "ayahNumber": 48,
+      "arabicText": "« اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَرِزْقًا طَيِّبًا وَعَمَلًا مُتَقَبَّلًا »",
+      "translationFr": "« Ô Allah, je Te demande un savoir utile, une subsistance pure et une œuvre acceptée »",
+      "translationEn": "“And be patient, [O Muhammad], for the decision of your Lord, for indeed, you are in Our eyes.”",
+      "contentHash": "واصبر لحكم ربك فإنك بأعيننا",
+      "audioUrl": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4783.mp3",
+      "videoUrl": "https://res.cloudinary.com/zmgzjmpl/video/upload/v1798567510/cqeq7669yego43qsnxgx.mp4",
+      "carouselSlides": [
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1798567499/dcznuhjbdxxaejhkuyct.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1798567500/btuupej7ck3pzegbckvu.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1798567500/q5yubrk6so53ducc0qmh.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1798567502/csv5gf6kyglud5xfy36o.png",
+        "https://res.cloudinary.com/zmgzjmpl/image/upload/v1798567502/nthqj5sgxcwq600lyiej.png"
+      ],
+      "cardImageUrl": "https://res.cloudinary.com/zmgzjmpl/image/upload/v1798567499/dcznuhjbdxxaejhkuyct.png",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "youtube"
+      ],
+      "reciterName": "Mishary Rashid Alafasy"
     }
   ],
   "lastCarouselRunAt": "2026-09-03T12:06:15.456Z",
-  "lastCarouselPackId": "carousel-sayyid-istighfar",
+  "lastCarouselPackId": "carousel-rizq-barakah",
   "publishedCarouselPackIds": [
     "carousel-sabah",
     "carousel-masaa",
@@ -11623,6 +11655,7 @@
     "carousel-masaa",
     "carousel-4-treasures",
     "carousel-karb-relief",
-    "carousel-sayyid-istighfar"
+    "carousel-sayyid-istighfar",
+    "carousel-rizq-barakah"
   ]
 }
